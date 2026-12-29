@@ -1,0 +1,27 @@
+{
+  "manifest_version": 2,
+  "name": "HasanAutoCallExtension",
+  "version": "1.0",
+  "description": "Mic booster, zoom, and call automation for Messenger",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "hasan.autocall@ext.local"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.messenger.com/*", "*://*.facebook.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": ["inject.js"],
+  "permissions": [
+    "nativeMessaging",
+    "nativeMessagingFromContent",
+    "geckoViewAddons",
+    "*://*.messenger.com/*",
+    "*://*.facebook.com/*"
+  ]
+}
