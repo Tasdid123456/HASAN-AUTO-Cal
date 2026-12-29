@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.hasan.autocall"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.hasan.autocall"
