@@ -50,6 +50,109 @@ jobs:
             cp app/src/main/res/mipmap-xxxhdpi/ic_launcher.png app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png
           fi
 
+      - name: Ensure all Drawable XML files exist
+        run: |
+          mkdir -p app/src/main/res/drawable
+
+          if [ ! -f "app/src/main/res/drawable/bg_box_card.xml" ]; then
+            cat << 'EOF' > app/src/main/res/drawable/bg_box_card.xml
+          <?xml version="1.0" encoding="utf-8"?>
+          <shape xmlns:android="http://schemas.android.com/apk/res/android">
+              <solid android:color="#0B1120" />
+              <stroke android:width="1.5dp" android:color="#00E5FF" />
+              <corners android:radius="10dp" />
+          </shape>
+          EOF
+          fi
+
+          if [ ! -f "app/src/main/res/drawable/bg_pill_id.xml" ]; then
+            cat << 'EOF' > app/src/main/res/drawable/bg_pill_id.xml
+          <?xml version="1.0" encoding="utf-8"?>
+          <shape xmlns:android="http://schemas.android.com/apk/res/android">
+              <solid android:color="#064E3B" />
+              <stroke android:width="1dp" android:color="#10B981" />
+              <corners android:radius="10dp" />
+          </shape>
+          EOF
+          fi
+
+          if [ ! -f "app/src/main/res/drawable/bg_pill_msg.xml" ]; then
+            cat << 'EOF' > app/src/main/res/drawable/bg_pill_msg.xml
+          <?xml version="1.0" encoding="utf-8"?>
+          <shape xmlns:android="http://schemas.android.com/apk/res/android">
+              <solid android:color="#0C4A6E" />
+              <stroke android:width="1dp" android:color="#38BDF8" />
+              <corners android:radius="10dp" />
+          </shape>
+          EOF
+          fi
+
+          if [ ! -f "app/src/main/res/drawable/bg_pill_status_green.xml" ]; then
+            cat << 'EOF' > app/src/main/res/drawable/bg_pill_status_green.xml
+          <?xml version="1.0" encoding="utf-8"?>
+          <shape xmlns:android="http://schemas.android.com/apk/res/android">
+              <solid android:color="#052E16" />
+              <stroke android:width="1dp" android:color="#22C55E" />
+              <corners android:radius="10dp" />
+          </shape>
+          EOF
+          fi
+
+          if [ ! -f "app/src/main/res/drawable/bg_pill_status_amber.xml" ]; then
+            cat << 'EOF' > app/src/main/res/drawable/bg_pill_status_amber.xml
+          <?xml version="1.0" encoding="utf-8"?>
+          <shape xmlns:android="http://schemas.android.com/apk/res/android">
+              <solid android:color="#451A03" />
+              <stroke android:width="1dp" android:color="#F59E0B" />
+              <corners android:radius="10dp" />
+          </shape>
+          EOF
+          fi
+
+          if [ ! -f "app/src/main/res/drawable/bg_url_bar.xml" ]; then
+            cat << 'EOF' > app/src/main/res/drawable/bg_url_bar.xml
+          <?xml version="1.0" encoding="utf-8"?>
+          <shape xmlns:android="http://schemas.android.com/apk/res/android">
+              <solid android:color="#1E293B" />
+              <stroke android:width="1dp" android:color="#334155" />
+              <corners android:radius="8dp" />
+          </shape>
+          EOF
+          fi
+
+          if [ ! -f "app/src/main/res/drawable/bg_btn_green_outline.xml" ]; then
+            cat << 'EOF' > app/src/main/res/drawable/bg_btn_green_outline.xml
+          <?xml version="1.0" encoding="utf-8"?>
+          <shape xmlns:android="http://schemas.android.com/apk/res/android">
+              <solid android:color="#064E3B" />
+              <stroke android:width="1dp" android:color="#22C55E" />
+              <corners android:radius="6dp" />
+          </shape>
+          EOF
+          fi
+
+          if [ ! -f "app/src/main/res/drawable/bg_btn_red_outline.xml" ]; then
+            cat << 'EOF' > app/src/main/res/drawable/bg_btn_red_outline.xml
+          <?xml version="1.0" encoding="utf-8"?>
+          <shape xmlns:android="http://schemas.android.com/apk/res/android">
+              <solid android:color="#450A0A" />
+              <stroke android:width="1dp" android:color="#EF4444" />
+              <corners android:radius="6dp" />
+          </shape>
+          EOF
+          fi
+
+          if [ ! -f "app/src/main/res/drawable/bg_btn_gray_outline.xml" ]; then
+            cat << 'EOF' > app/src/main/res/drawable/bg_btn_gray_outline.xml
+          <?xml version="1.0" encoding="utf-8"?>
+          <shape xmlns:android="http://schemas.android.com/apk/res/android">
+              <solid android:color="#1E293B" />
+              <stroke android:width="1dp" android:color="#64748B" />
+              <corners android:radius="6dp" />
+          </shape>
+          EOF
+          fi
+
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v6
         with:
