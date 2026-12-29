@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050811"
+    android:orientation="vertical"
+    android:padding="4dp">
+
+    <!-- Top Animated Title -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#0D1322"
+        android:gravity="center"
+        android:paddingVertical="5dp">
+
+        <TextView
+            android:id="@+id/tvAnimatedTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:letterSpacing="0.08"
+            android:text="𝗛𝗔𝗦𝗔𝗡 𝗔𝗨𝗧𝗢 𝗖𝗔𝗟𝗟"
+            android:textColor="#00FFCC"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Global Controls: ALL CALL, CALL END, MIC BOOST -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:background="#0F172A"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="4dp">
+
+        <Button
+            android:id="@+id/btnAllCall"
+            android:layout_width="0dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:backgroundTint="#00C853"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="ALL CALL"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnAllEnd"
+            android:layout_width="0dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#D50000"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="CALL END"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.2"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvMicLevel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MIC BOOST: 4.0x"
+                android:textColor="#FFD600"
+                android:textSize="9.5sp"
+                android:textStyle="bold" />
+
+            <SeekBar
+                android:id="@+id/seekMicBoost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="50"
+                android:progress="30" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Row 1 (Box 1 & Box 2) -->
+    <LinearLayout
+        android:id="@+id/rowTop"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="4dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <include
+            android:id="@+id/box1"
+            layout="@layout/item_messenger_box"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="2dp"
+            android:layout_weight="1" />
+
+        <include
+            android:id="@+id/box2"
+            layout="@layout/item_messenger_box"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="2dp"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <!-- Row 2 (Box 3 & Box 4) -->
+    <LinearLayout
+        android:id="@+id/rowBottom"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="4dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <include
+            android:id="@+id/box3"
+            layout="@layout/item_messenger_box"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="2dp"
+            android:layout_weight="1" />
+
+        <include
+            android:id="@+id/box4"
+            layout="@layout/item_messenger_box"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="2dp"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+</LinearLayout>
