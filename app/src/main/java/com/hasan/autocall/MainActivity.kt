@@ -509,7 +509,7 @@ class MainActivity : AppCompatActivity() {
             override fun onLocationChange(
                 s: GeckoSession,
                 url: String?,
-                perms: MutableList<GeckoSession.PermissionDelegate.ContentPermission>,
+                perms: List<GeckoSession.PermissionDelegate.ContentPermission>,
                 hasUserGesture: Boolean
             ) {
                 if (!url.isNullOrBlank()) {
