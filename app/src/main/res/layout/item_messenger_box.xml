@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_box_card"
+    android:orientation="vertical"
+    android:padding="4dp">
+
+    <!-- Row 1: ID Pill, Lock, MSG Pill, Status Pill -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="2dp">
+
+        <TextView
+            android:id="@+id/tvBoxId"
+            android:layout_width="wrap_content"
+            android:layout_height="18dp"
+            android:background="@drawable/bg_pill_id"
+            android:gravity="center"
+            android:paddingHorizontal="6dp"
+            android:text="ID 1"
+            android:textColor="#34D399"
+            android:textSize="9sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="3dp"
+            android:text="🔒"
+            android:textSize="10sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="18dp"
+            android:layout_marginStart="3dp"
+            android:background="@drawable/bg_pill_msg"
+            android:gravity="center"
+            android:paddingHorizontal="6dp"
+            android:text="MSG"
+            android:textColor="#38BDF8"
+            android:textSize="9sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/tvBoxStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="18dp"
+            android:background="@drawable/bg_pill_status_amber"
+            android:gravity="center"
+            android:paddingHorizontal="6dp"
+            android:text="Login"
+            android:textColor="#FBBF24"
+            android:textSize="8.5sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Row 2: Mini Browser Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="22dp"
+        android:layout_marginTop="2dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="1dp">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="16dp"
+            android:layout_height="20dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="←"
+            android:textColor="#CBD5E1"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnForward"
+            android:layout_width="16dp"
+            android:layout_height="20dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="→"
+            android:textColor="#CBD5E1"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnReload"
+            android:layout_width="16dp"
+            android:layout_height="20dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="↻"
+            android:textColor="#CBD5E1"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvUrlBar"
+            android:layout_width="0dp"
+            android:layout_height="18dp"
+            android:layout_marginHorizontal="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_url_bar"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:paddingHorizontal="5dp"
+            android:text="https://www.messenger.com"
+            android:textColor="#E2E8F0"
+            android:textSize="8sp" />
+
+        <TextView
+            android:id="@+id/btnKeyLogin"
+            android:layout_width="19dp"
+            android:layout_height="19dp"
+            android:layout_marginEnd="2dp"
+            android:background="@drawable/bg_url_bar"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="🔑"
+            android:textSize="9sp" />
+
+        <TextView
+            android:id="@+id/btnExpand"
+            android:layout_width="19dp"
+            android:layout_height="19dp"
+            android:background="@drawable/bg_pill_msg"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="⛶"
+            android:textColor="#38BDF8"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Row 3: DESK, Zoom (- 100% +), Speaker, CALL, END -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="22dp"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="3dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="1dp">
+
+        <TextView
+            android:id="@+id/btnDesk"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:background="@drawable/bg_btn_green_outline"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:paddingHorizontal="4dp"
+            android:text="💻DESK"
+            android:textColor="#4ADE80"
+            android:textSize="7.5sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnZoomOut"
+            android:layout_width="15dp"
+            android:layout_height="20dp"
+            android:layout_marginStart="2dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="−"
+            android:textColor="#E2E8F0"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvZoomLevel"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:gravity="center"
+            android:text="100%"
+            android:textColor="#CBD5E1"
+            android:textSize="8sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnZoomIn"
+            android:layout_width="15dp"
+            android:layout_height="20dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="+"
+            android:textColor="#E2E8F0"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnSpk"
+            android:layout_width="22dp"
+            android:layout_height="20dp"
+            android:layout_marginStart="2dp"
+            android:background="@drawable/bg_btn_green_outline"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="🔊"
+            android:textSize="10sp" />
+
+        <TextView
+            android:id="@+id/btnCall"
+            android:layout_width="0dp"
+            android:layout_height="20dp"
+            android:layout_marginStart="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_btn_green_outline"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="CALL"
+            android:textColor="#4ADE80"
+            android:textSize="8sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnEnd"
+            android:layout_width="0dp"
+            android:layout_height="20dp"
+            android:layout_marginStart="2dp"
+            android:layout_weight="0.9"
+            android:background="@drawable/bg_btn_red_outline"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="END"
+            android:textColor="#F87171"
+            android:textSize="8sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Web Content Area -->
+    <org.mozilla.geckoview.GeckoView
+        android:id="@+id/geckoView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:focusable="true"
+        android:focusableInTouchMode="true" />
+
+    <!-- Bottom Status Footer -->
+    <TextView
+        android:id="@+id/tvBoxFooter"
+        android:layout_width="match_parent"
+        android:layout_height="16dp"
+        android:ellipsize="end"
+        android:gravity="center_vertical"
+        android:maxLines="1"
+        android:paddingHorizontal="3dp"
+        android:text="Isolated ID 1 • Desktop • Booster Mic 4.0x"
+        android:textColor="#34D399"
+        android:textSize="8sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
